@@ -285,8 +285,8 @@
         fetchCategoriesByType("blogs"),
         fetchBlogById(id),
       ]);
-      console.log(blog);
-      console.log("ccategory",categories);
+      console.log("blog",blog);
+      console.log("categories",categories);
       renderView("categories-template", "categories", categories);
       renderView("blog-template", "blog", blog);
       })();
